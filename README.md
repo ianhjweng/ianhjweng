@@ -22,7 +22,3 @@ I'm a software developer passionate about building clean, efficient solutions to
 - 💼 Open to opportunities and interesting projects
 - 📧 Feel free to reach out via [email](mailto:ianhjweng@outlook.com)
 - 🔗 Connect with me on [LinkedIn](https://linkedin.com/in/ianhjweng)
-
----
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ianhjweng&show_icons=true&theme=default&hide_border=true&count_private=true)
