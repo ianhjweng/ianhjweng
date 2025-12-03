@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Ian 👋
 
-<!--
-**ianhjweng/ianhjweng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer passionate about building clean, efficient solutions to real-world problems. I enjoy working across the stack and learning new technologies that help me create better products.
 
-Here are some ideas to get you started:
+## What I Do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Build web applications with modern frameworks and tools
+- Write clean, maintainable code that scales
+- Leverage AI as a development accelerator while driving all architectural decisions
+- Collaborate with teams to deliver quality software
+- Continuously learn and adapt to new technologies
+
+## What I'm Interested In
+
+- Full-stack development
+- Cloud technologies and infrastructure
+- Product development and user experience
+- Open source collaboration
+
+## Get In Touch
+
+- 💼 Open to opportunities and interesting projects
+- 📧 Feel free to reach out via [email](mailto:ianhjweng@outlook.com)
+- 🔗 Connect with me on [LinkedIn](https://linkedin.com/in/ianhjweng)
+
+---
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ianhjweng&show_icons=true&theme=default&hide_border=true&count_private=true)
